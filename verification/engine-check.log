@@ -1,0 +1,15 @@
+session error: (1 Operation not permitted) open: Operation not permitted [system:1 at /home/runner/work/libtorrent4j/libtorrent4j/boost/boost/asio/detail/reactive_socket_service.hpp:133 in function 'open']
+DHT error [hostname_lookup] (2) Host not found (non-authoritative), try again later
+DHT error [hostname_lookup] (2) Host not found (non-authoritative), try again later
+added torrent: test.mp4
+8fe77c: state changed to: checking
+8fe77c file priorities updated
+path=/workspace/scratch/7418b41e75cd/android-work/test-fixture/8fe77ce75e61ea6cb611c1977389460f46b4f25c/test.mp4 size=400000
+state=CHECKING_FILES error=Success pieces=0
+state=CHECKING_FILES error=Success pieces=0
+state=CHECKING_FILES error=Success pieces=0
+state=CHECKING_FILES error=Success pieces=0
+state=CHECKING_FILES error=Success pieces=0
+Exception in thread "main" java.io.IOException: Waiting for torrent peers timed out. Retry playback.
+	at com.streambrowser.mobile.TorrentEngine.await(TorrentEngine.java:67)
+	at com.streambrowser.mobile.EngineCheck.main(EngineCheck.java:14)

@@ -1,0 +1,7 @@
+Version 0.3.0-beta / code 3
+Clean assembleDebug lintDebug: BUILD SUCCESSFUL
+0 errors, 25 warnings
+NavigationCheck: passed
+video-capture-check.cjs: passed
+APK signature verification: passed; certificate matches 0.2.0-beta
+Phone appearance, WebView integration and actual playback still require device testing.

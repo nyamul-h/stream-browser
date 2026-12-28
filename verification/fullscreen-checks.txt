@@ -1,0 +1,6 @@
+Version 0.4.0-beta / code 4
+assembleDebug lintDebug: BUILD SUCCESSFUL
+0 errors, 25 warnings
+video-capture-check.cjs: passed direct-media, web fullscreen landscape/portrait, autoplay and unsafe-scheme checks.
+APK signature verified; certificate identical to 0.3.0 beta.
+Physical phone fullscreen/cutout and website interaction testing remains required.

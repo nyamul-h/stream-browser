@@ -1,0 +1,6 @@
+Version 0.2.0-beta / code 2
+assembleDebug lintDebug: BUILD SUCCESSFUL
+Lint: 0 errors, 24 warnings (localization, browser JavaScript, backup configuration and ChromeOS ABI).
+APK signature verification: passed.
+Video orientation: decoded dimensions including pixel aspect ratio; manual override; browser resets orientation.
+No emulator or phone testing performed. Playback, layout and auto-rotation need device verification.
